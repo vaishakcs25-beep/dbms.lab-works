@@ -11,3 +11,6 @@
 [WEEK 5 AND WEEK 6 DBMS.docx](https://github.com/user-attachments/files/34305764/WEEK.5.AND.WEEK.6.DBMS.docx)
 
 [week 7 dbms.docx](https://github.com/user-attachments/files/34957079/week.7.dbms.docx)
+
+
+[Uploading Vaishali_Parameshwar_Naik_1WA25CS297_updated (1).docx…]()
